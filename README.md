@@ -1,7 +1,8 @@
-# Nefes — Gizlilik Politikası
+# Smokeless Habit — Gizlilik Politikası
 
-Bu depo yalnızca [Nefes](https://github.com/leoren1/nefes) iOS uygulamasının
-gizlilik politikasını barındırır. Uygulama kaynağı ayrı ve özel bir depodadır.
+Bu depo yalnızca [Smokeless Habit](https://github.com/leoren1/nefes) iOS
+uygulamasının gizlilik politikasını barındırır. Uygulama kaynağı ayrı ve özel
+bir depodadır.
 
 Yayınlanan adres: https://erdinctazegul.github.io/nefes-privacy/
 
